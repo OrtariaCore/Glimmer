@@ -1,0 +1,509 @@
+{
+ "fields": {
+  "prose, code": "tokens per second: median, lowest, highest, number of answers",
+  "p95-*": "the same with top_p 0.95",
+  "reads": "for each document: tokens of the prompt, seconds to the first token, tokens per second",
+  "bus": "PCIe generation, lanes",
+  "quality": "right answers of 20, French of 6, maths of 8, code of 6"
+ },
+ "runs": [
+  {
+   "card": "RTX 5090",
+   "prose": [
+    216,
+    185,
+    244,
+    6
+   ],
+   "first_ms": 26,
+   "code": [
+    564,
+    321,
+    892,
+    6
+   ],
+   "p95-prose": null,
+   "p95-code": null,
+   "reads": {
+    "docA1": [
+     [
+      7220,
+      0.81,
+      8863
+     ]
+    ],
+    "docB2": [
+     [
+      7387,
+      0.84,
+      8777
+     ]
+    ],
+    "docD3": [
+     [
+      7192,
+      0.83,
+      8708
+     ]
+    ],
+    "fait15K": [
+     [
+      13868,
+      1.62,
+      8583
+     ]
+    ],
+    "fait30K": [
+     [
+      27938,
+      3.44,
+      8115
+     ]
+    ]
+   },
+   "vram_peak_mib": 22868,
+   "watts_max": 503,
+   "bus": [
+    5.0,
+    16.0
+   ],
+   "ram_server_peak_mib": 462,
+   "ram_free_min_mib": 28648,
+   "quality": null,
+   "pc": {
+    "cpu_name": "AMD Ryzen 7 7800X3D 8-Core Processor",
+    "cpu_ram": 31193,
+    "pcie_bw": 47.5,
+    "pci_gen": 5.0,
+    "gpu_lanes": 16,
+    "gpu_max_power": 500.0,
+    "driver_version": "580.178.04"
+   },
+   "file": "glimmer24"
+  },
+  {
+   "card": "RTX 4090",
+   "prose": [
+    124,
+    109,
+    134,
+    6
+   ],
+   "first_ms": 40,
+   "code": [
+    294,
+    249,
+    429,
+    6
+   ],
+   "p95-prose": null,
+   "p95-code": null,
+   "reads": {
+    "docA1": [
+     [
+      7220,
+      1.13,
+      6394
+     ]
+    ],
+    "docB2": [
+     [
+      7387,
+      1.18,
+      6281
+     ]
+    ],
+    "docD3": [
+     [
+      7192,
+      1.15,
+      6239
+     ]
+    ],
+    "fait15K": [
+     [
+      13868,
+      2.22,
+      6255
+     ]
+    ],
+    "fait30K": [
+     [
+      27938,
+      4.52,
+      6186
+     ]
+    ]
+   },
+   "vram_peak_mib": 22764,
+   "watts_max": 374,
+   "bus": [
+    3.0,
+    16.0
+   ],
+   "ram_server_peak_mib": 465,
+   "ram_free_min_mib": 122350,
+   "quality": null,
+   "pc": {
+    "cpu_name": "Xeon® E5-2695 v4 ",
+    "cpu_ram": 128720,
+    "pcie_bw": 10.5,
+    "pci_gen": 3.0,
+    "gpu_lanes": 16,
+    "gpu_max_power": 370.0,
+    "driver_version": "610.57.04"
+   },
+   "file": "glimmer24"
+  },
+  {
+   "card": "RTX 3090",
+   "prose": [
+    107,
+    96,
+    117,
+    2
+   ],
+   "first_ms": 55,
+   "code": [
+    302,
+    222,
+    381,
+    2
+   ],
+   "p95-prose": null,
+   "p95-code": null,
+   "reads": {
+    "docA1": [
+     [
+      7220,
+      2.33,
+      3095
+     ]
+    ],
+    "fait15K": [
+     [
+      13868,
+      4.54,
+      3055
+     ]
+    ]
+   },
+   "vram_peak_mib": 22634,
+   "watts_max": 349,
+   "bus": [
+    4.0,
+    16.0
+   ],
+   "ram_server_peak_mib": 471,
+   "ram_free_min_mib": 34436,
+   "quality": null,
+   "file": "glimmer24"
+  },
+  {
+   "card": "RTX 5070 Ti",
+   "prose": [
+    110,
+    95,
+    118,
+    6
+   ],
+   "first_ms": 55,
+   "code": [
+    222,
+    178,
+    458,
+    6
+   ],
+   "p95-prose": null,
+   "p95-code": null,
+   "reads": {
+    "docA1": [
+     [
+      7220,
+      2.28,
+      3168
+     ]
+    ],
+    "docB2": [
+     [
+      7387,
+      2.35,
+      3138
+     ]
+    ],
+    "docD3": [
+     [
+      7192,
+      2.32,
+      3104
+     ]
+    ],
+    "fait15K": [
+     [
+      13868,
+      4.51,
+      3072
+     ]
+    ],
+    "fait30K": [
+     [
+      27938,
+      9.42,
+      2965
+     ]
+    ]
+   },
+   "vram_peak_mib": 15266,
+   "watts_max": 301,
+   "bus": [
+    5.0,
+    16.0
+   ],
+   "ram_server_peak_mib": 4580,
+   "ram_free_min_mib": 24732,
+   "quality": null,
+   "pc": {
+    "cpu_name": "AMD Ryzen 5 9600X 6-Core Processor",
+    "cpu_ram": 31224,
+    "pcie_bw": 55.1,
+    "pci_gen": 5.0,
+    "gpu_lanes": 16,
+    "gpu_max_power": 300.0,
+    "driver_version": "595.91.07"
+   },
+   "file": "glimmer16"
+  },
+  {
+   "card": "RTX 5070 (new kernels)",
+   "prose": [
+    82,
+    77,
+    87,
+    6
+   ],
+   "first_ms": 89,
+   "code": [
+    188,
+    117,
+    240,
+    6
+   ],
+   "p95-prose": null,
+   "p95-code": null,
+   "reads": {
+    "docA1": [
+     [
+      7220,
+      3.59,
+      2013
+     ]
+    ],
+    "docB2": [
+     [
+      7387,
+      3.73,
+      1981
+     ]
+    ],
+    "docD3": [
+     [
+      7192,
+      3.64,
+      1976
+     ]
+    ],
+    "fait15K": [
+     [
+      13868,
+      7.03,
+      1972
+     ]
+    ],
+    "fait30K": [
+     [
+      27938,
+      14.57,
+      1918
+     ]
+    ]
+   },
+   "vram_peak_mib": 10888,
+   "watts_max": 223,
+   "bus": [
+    4.0,
+    16.0
+   ],
+   "ram_server_peak_mib": 4512,
+   "ram_free_min_mib": 27150,
+   "quality": [
+    18,
+    4,
+    8,
+    6
+   ],
+   "pc": {
+    "cpu_name": "AMD Ryzen 5 9600X 6-Core Processor",
+    "cpu_ram": 31194,
+    "pcie_bw": 27.5,
+    "pci_gen": 4.0,
+    "gpu_lanes": 16,
+    "gpu_max_power": 250.0,
+    "driver_version": "615.71.09"
+   },
+   "file": "glimmer12"
+  },
+  {
+   "card": "RTX 5070 (old kernels)",
+   "prose": [
+    85,
+    74,
+    94,
+    6
+   ],
+   "first_ms": 90,
+   "code": [
+    224,
+    113,
+    234,
+    6
+   ],
+   "p95-prose": null,
+   "p95-code": null,
+   "reads": {
+    "docA1": [
+     [
+      7220,
+      4.15,
+      1741
+     ]
+    ],
+    "docB2": [
+     [
+      7387,
+      4.31,
+      1713
+     ]
+    ],
+    "docD3": [
+     [
+      7192,
+      4.21,
+      1708
+     ]
+    ],
+    "fait15K": [
+     [
+      13868,
+      8.13,
+      1706
+     ]
+    ],
+    "fait30K": [
+     [
+      27938,
+      16.71,
+      1672
+     ]
+    ]
+   },
+   "vram_peak_mib": 10884,
+   "watts_max": 253,
+   "bus": [
+    4.0,
+    16.0
+   ],
+   "ram_server_peak_mib": 4473,
+   "ram_free_min_mib": 27255,
+   "quality": null,
+   "pc": {
+    "cpu_name": "AMD Ryzen 5 9600X 6-Core Processor",
+    "cpu_ram": 31194,
+    "pcie_bw": 27.5,
+    "pci_gen": 4.0,
+    "gpu_lanes": 16,
+    "gpu_max_power": 250.0,
+    "driver_version": "615.71.09"
+   },
+   "file": "glimmer12"
+  },
+  {
+   "card": "RTX 3060",
+   "prose": [
+    42,
+    39,
+    46,
+    6
+   ],
+   "first_ms": 164,
+   "code": [
+    108,
+    87,
+    142,
+    6
+   ],
+   "p95-prose": null,
+   "p95-code": null,
+   "reads": {
+    "docA1": [
+     [
+      7220,
+      8.15,
+      886
+     ]
+    ],
+    "docB2": [
+     [
+      7387,
+      8.52,
+      867
+     ]
+    ],
+    "docD3": [
+     [
+      7192,
+      8.28,
+      868
+     ]
+    ],
+    "fait15K": [
+     [
+      13868,
+      15.98,
+      868
+     ]
+    ],
+    "fait30K": [
+     [
+      27938,
+      32.6,
+      857
+     ]
+    ]
+   },
+   "vram_peak_mib": 10837,
+   "watts_max": 171,
+   "bus": [
+    3.0,
+    8.0
+   ],
+   "ram_server_peak_mib": 4491,
+   "ram_free_min_mib": 12455,
+   "quality": [
+    17,
+    3,
+    8,
+    6
+   ],
+   "pc": {
+    "cpu_name": "AMD Ryzen Threadripper 1950X 16-Core Processor",
+    "cpu_ram": 15989,
+    "pcie_bw": 6.3,
+    "pci_gen": 3.0,
+    "gpu_lanes": 8,
+    "gpu_max_power": 170.0,
+    "driver_version": "595.99.02"
+   },
+   "file": "glimmer12"
+  }
+ ]
+}
