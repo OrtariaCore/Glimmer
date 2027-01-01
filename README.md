@@ -121,13 +121,7 @@ That llama.cpp build was the former content of this repository. Its measurements
 
 ## Install
 
-**The easy way.** The application looks at your card, advises a model, downloads it and starts it.
-
-[![Download for Windows](https://img.shields.io/badge/Download_for_Windows-002FA7?style=for-the-badge)](https://github.com/OrtariaCore/OrtariaCore/releases/latest/download/OrtariaCore-Windows.exe) [![Terminal version for Windows](https://img.shields.io/badge/Terminal_version_for_Windows-060608?style=for-the-badge)](https://github.com/OrtariaCore/OrtariaCore/releases/latest/download/OrtariaCore-Terminal-Windows.exe)
-
-Open the file, and OrtariaCore installs itself for your account, without administrator rights. The files are not signed yet, so Windows may show a warning. **Windows is a test version: its engine has never run on a graphics card there.**
-
-Or with one command:
+[OrtariaCore](https://github.com/OrtariaCore/OrtariaCore) is the engine that runs this model. It needs a GeForce RTX 3000, 4000 or 5000 and the NVIDIA driver 580 or newer. It installs for your account, without administrator rights, and there is nothing else to install.
 
 ```bash
 # Linux
@@ -139,7 +133,18 @@ curl -fsSL https://github.com/OrtariaCore/OrtariaCore/releases/latest/download/i
 irm https://github.com/OrtariaCore/OrtariaCore/releases/latest/download/install.ps1 | iex
 ```
 
-`install-app.sh` and `install-app.ps1` install the version with a window. All the figures of this page come from Linux.
+Then, on both:
+
+```bash
+ortariacore get glimmer
+ortariacore run glimmer
+```
+
+`get` downloads the version for your card: 19.2 GB for 24 GB of card, 18.3 for 16, 12.4 for 12, with the draft model and the image encoder, checks the files, and goes on from where it was if it is cut. `run` chooses the settings from the memory that is free, then the OpenAI-compatible API is at `http://127.0.0.1:8080/v1`. Ctrl+C stops it. [First question, other programs, problems](https://github.com/OrtariaCore/OrtariaCore#3-start-it).
+
+The uncensored files are not in `ortariacore get`: download the one for your card, put it beside the other Glimmer files (`ortariacore list` says where), and give it to `ortariacore run glimmer`, with its full path.
+
+**Windows is a test version: its engine has never run on a graphics card there.** All the figures of this page come from Linux.
 
 **By hand**, on Linux, with the CUDA toolkit 13 and an NVIDIA driver 580 or newer:
 
